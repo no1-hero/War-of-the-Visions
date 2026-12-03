@@ -1,0 +1,10 @@
+/WOTV Collection/*
+!/WOTV Collection/Projects/
+/WOTV Collection/Projects/*
+!/WOTV Collection/Projects/Visions Workshop (local)/
+/WOTV Collection/Projects/Visions Workshop (local)/data.js
+/Visions Workshop/
+__pycache__/
+.env
+.env.*
+visions-workspace*.json
