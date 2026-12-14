@@ -45,3 +45,9 @@ Check the intended Git diff, build, relevant tests, data integrity, migration co
 Summarize the objective, decisions and rationale, affected paths and IDs, completed changes, Git state, tests and outcomes, unresolved conflicts and next action. Distinguish proposed, locally saved, committed and deployed work. Turn loose feedback into prioritized tasks with acceptance criteria. Omit secrets and private payloads.
 
 For routine requests, lead with the result and include only relevant evidence, limitations and next steps. For a full review, finish with a recommendation, the strongest objection and what evidence would change the recommendation.
+
+## Standing instructions from chat
+
+Record new standing project instructions and corrections from the user in this file as they arise. Preserve unrelated guidance, avoid duplicate rules, and tell the user whenever AGENTS.md is updated. Keep one-time tasks and changing progress in the Rework Tracker.
+
+For unit and ability lookups, assume level 140, full EX progression, Transcendence and Dream Enhancement unlocked for every unit unless the user specifies otherwise. Report only the final applicable ability version. Resolve replacements before counting effects, retain distinct unit variants and flag conditional or mode-specific effects. Do not count superseded base skills separately.
