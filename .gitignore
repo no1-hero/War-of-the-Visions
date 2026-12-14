@@ -3,7 +3,11 @@
 /WOTV Collection/Projects/*
 !/WOTV Collection/Projects/Visions Workshop (local)/
 /WOTV Collection/Projects/Visions Workshop (local)/data.js
-/Visions Workshop/
+/Visions Workshop/dist/
+/Visions Workshop/node_modules/
+/Visions Workshop/.openai/
+/Visions Workshop/.env*
+/Visions Workshop/*.zip
 __pycache__/
 .env
 .env.*

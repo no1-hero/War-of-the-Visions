@@ -1,0 +1,332 @@
+/* Formation metadata, abilities, and draft controls. */
+.formation-card .formation-unit-meta{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;
+  gap:.2rem .5rem;margin:0;padding:.37rem .47rem;border-radius:.2rem;
+  border:1px solid #8f7654;background:#43372b;color:#fff5df;
+  font-size:.88rem;line-height:1.25;overflow-wrap:anywhere
+}
+.formation-card .formation-unit-meta>:last-child{flex:none;color:#ffe3a7;white-space:nowrap}
+.formation-card .formation-right .formation-supports button small{font-size:.75rem}
+.formation-card .formation-right .formation-ability-report{
+  max-block-size:none;overflow:visible;overscroll-behavior:auto;scrollbar-gutter:auto
+}
+.formation-card .formation-right .formation-ability-report>div{grid-template-columns:minmax(4rem,auto) minmax(0,1fr)}
+.formation-card .formation-right .formation-ability-report dt,
+.formation-card .formation-right .formation-ability-report :is(button,.formation-report-empty){font-size:.85rem;line-height:1.3}
+.formation-card .formation-action-footer .formation-card-actions :is(button,a){font-size:.88rem;min-block-size:2.6rem}
+.formation-draft-status{
+  flex-basis:100%;grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .65rem;
+  border-top:1px solid #98825e;padding:.36rem .1rem 0;font-size:.89rem
+}
+.formation-draft-status:not(:has(> :not([hidden]))){display:none}
+.formation-card .formation-nameplate{
+  display:grid;grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;
+  block-size:auto;min-block-size:0;gap:.12rem
+}
+.formation-card .formation-nameplate button.formation-unit-name{
+  max-inline-size:100%;min-block-size:1.625rem;padding:0 .12rem;border:0;border-radius:3px;background:transparent;
+  font-family:inherit;font-weight:inherit;line-height:1.13;text-align:left;cursor:pointer;
+  text-decoration:underline;text-decoration-color:#c6a87a;text-decoration-thickness:1px;text-underline-offset:.15em
+}
+.formation-card .formation-nameplate button.formation-unit-name:is(:hover,:focus-visible){
+  color:#fff0c1;text-decoration-color:currentColor
+}
+.formation-card .formation-nameplate button.formation-unit-name:focus-visible{
+  outline:2px solid #f4d48e;outline-offset:2px
+}
+.formation-draft-status p{margin:0;color:#fff0cd}
+.formation-draft-status [hidden]{display:none}
+.formation-share-label{color:#ffe4a6;font-size:.86rem;font-weight:700}
+.formation-name-dialog{width:min(29rem,calc(100vw - 1.5rem));padding:0}
+.formation-name-form{padding:.75rem;color:#fff3dc}
+.formation-name-form label{display:grid;gap:.36rem}
+.formation-name-form input{
+  width:100%;min-height:2.55rem;padding:.36rem .5rem;border:1px solid #ae946d;
+  border-radius:4px;background:#352b22;color:#fff5df;font:inherit
+}
+.formation-name-form p{font-size:.9rem}
+.formation-name-form [role=alert]{color:#ffb5a5}
+@media (max-width:600px) {
+  .formation-card .formation-right .formation-ability-report>div{grid-template-columns:minmax(4.2rem,auto) minmax(0,1fr)}
+}
+
+/* Group whole controls, not fragments of names or values, on narrow displays. */
+.formation-tools .formation-mode-control>select{flex:1 1 0}
+.formation-footer .formation-cost-parts{column-gap:.42rem}
+.formation-footer .formation-commands{gap:.35rem;max-inline-size:100%}
+.formation-footer .formation-share-label{margin-inline-end:.28rem}
+.party-pick-dialog .party-picker-key-hint{
+  margin:.24rem 0 .55rem;color:#ecdbbf;font-size:.8rem;line-height:1.4
+}
+.party-picker-key-hint kbd{
+  display:inline-block;padding:0 .22rem;border:1px solid #9e886b;border-radius:.2rem;
+  background:#3c3027;color:#fff2d3;font:inherit;font-weight:650;white-space:nowrap
+}
+.party-import-dialog{max-inline-size:calc(100vi - 1rem);box-sizing:border-box}
+.party-import-paste-actions{display:flex;justify-content:flex-end}
+.party-import-dialog [data-party-import-preview] h3{margin:.3rem 0;color:#ffe4a6}
+.party-import-dialog .party-import-slots{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.28rem}
+.party-import-slots>li{
+  display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:baseline;gap:.15rem .55rem;
+  padding:.38rem .48rem;border:1px solid #8f7654;border-radius:.32rem;background:#43372b;
+}
+.party-import-slots>li>strong{font-size:.8rem;color:#ffe4a6}
+.party-import-slots>li>:is(span,small){overflow-wrap:anywhere}
+.party-import-slots>li>small{grid-column:2;color:#ecdbbf}
+@media(max-width:480px){
+  .formation-footer .formation-commands{margin-inline-start:0}
+  .formation-footer .formation-commands .button{white-space:normal}
+  .formation-tools .formation-save-control>select{flex:1 1 0}
+  .party-import-dialog .party-dialog-footer{flex-wrap:wrap;gap:.35rem}
+}
+
+.formation-empty-action{display:none}
+
+/* PfM: one row per empty slot, with the same one-tap picker as a filled slot. */
+@media(max-width:600px){
+  .team-builder{min-inline-size:0}
+  .team-builder .formation-grid{grid-template-columns:minmax(0,1fr);padding:.28rem}
+  .team-builder .formation-grid>.formation-card:not(:has(.formation-left)):not([hidden]){
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(7.6rem,auto);grid-template-rows:auto;
+    align-items:center;gap:.4rem;min-block-size:0;padding:.28rem
+  }
+  .formation-grid>.formation-card:not(:has(.formation-left)) .formation-nameplate{
+    grid-column:1;grid-row:1;margin:0;align-self:stretch;display:grid;align-items:start
+  }
+  .formation-grid>.formation-card:not(:has(.formation-left)) .formation-unit-name{font-size:1rem}
+  .formation-grid>.formation-card:not(:has(.formation-left)) .formation-portrait-panel{
+    grid-column:2;grid-row:1;margin:0;padding:0;background:none;border:0;box-shadow:none
+  }
+  .formation-grid>.formation-card:not(:has(.formation-left)) .formation-portrait-action{
+    display:flex;align-items:center;justify-content:center;gap:.24rem;
+    inline-size:100%;min-block-size:2.75rem;block-size:auto;padding:.35rem .4rem;
+    border:1px solid #aa95b5;border-radius:.22rem;
+    background:linear-gradient(#52648f,#374973);color:#fff7e8
+  }
+  .formation-grid>.formation-card:not(:has(.formation-left)) .formation-portrait-empty{
+    display:inline;inline-size:auto;block-size:auto;min-block-size:0;aspect-ratio:auto;
+    background:none;border:0;box-shadow:none;font-size:1rem;color:inherit
+  }
+  .formation-empty-action{display:inline;font-weight:650;font-size:.875rem;white-space:nowrap}
+  .formation-grid .formation-empty{display:none}
+  .formation-card .formation-right .formation-slots small{font-size:.75rem;white-space:normal}
+  .formation-card .formation-action-footer :is(button,a){min-block-size:2.75rem;white-space:normal}
+  .formation-card .formation-left .formation-core dd{white-space:nowrap}
+  .formation-card .formation-left .formation-combat-stats dt{white-space:normal;overflow-wrap:anywhere}
+  .formation-card .formation-right .formation-ability-report>div{
+    grid-template-columns:minmax(5rem,35%) minmax(0,1fr)
+  }
+  .formation-card .formation-right .formation-ability-report button{min-block-size:2.75rem;white-space:normal}
+  .formation-card .formation-right .formation-supports button{min-block-size:2.75rem;min-inline-size:0;white-space:normal}
+
+  /* Keep mode and saved-name fields intact; the actions get their own row. */
+  .team-builder header.formation-tools{
+    display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;
+    gap:.36rem;padding:.38rem
+  }
+  .team-builder header.formation-tools>*{grid-column:1/-1;min-inline-size:0}
+  .formation-header-identity{gap:.5rem}
+  .formation-header-identity :is(h1,h2){font-size:clamp(1.26rem,5vw,1.6rem);white-space:normal}
+  .team-builder .formation-tools .formation-mode-control{display:grid;grid-template-columns:3.6rem minmax(0,1fr);align-items:center}
+  .team-builder .formation-tools .formation-template-tools{
+    display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);
+    align-items:start;gap:.36rem
+  }
+  .team-builder .formation-tools .formation-save-control{
+    grid-column:1/-1;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);align-items:center
+  }
+  .team-builder .formation-tools .formation-save-control>select{inline-size:100%}
+  .team-builder .formation-tools-actions,.team-builder .formation-footer .formation-commands{
+    display:flex;flex-wrap:wrap;justify-content:start;gap:.32rem;max-inline-size:100%;margin:0
+  }
+  .team-builder .formation-tools-actions>*{flex:1 1 auto}
+  .team-builder .formation-tools-actions>form .button{inline-size:100%}
+  .team-builder :is(.formation-tools,.formation-footer,.party-setup-bar,.party-review-bar) :is(.button,select){
+    min-block-size:2.75rem;max-inline-size:100%;font-size:.875rem;line-height:1.2;
+    white-space:normal;text-align:center
+  }
+  .team-builder :is(.formation-mode-control,.formation-save-control) select{font-size:1rem}
+  .team-builder .formation-tools .formation-template-tools label{font-size:.875rem}
+  .team-builder .formation-draft-status{line-height:1.3;font-size:.82rem}
+  .team-builder .formation-footer{align-items:start;padding-inline:0}
+  .team-builder .formation-footer .formation-costs{inline-size:100%}
+  .team-builder .formation-footer .formation-commands{inline-size:100%}
+  .team-builder .formation-footer .formation-commands .button{flex:1 1 auto}
+
+  /* Builder fields and dialogs: labels survive narrow widths and input zoom. */
+  .team-builder:not(.party-formation)>.client-titlebar{
+    grid-template-columns:minmax(0,1fr);height:auto;min-height:0;gap:.32rem;padding:.45rem
+  }
+  .team-builder:not(.party-formation)>.client-titlebar h1{
+    grid-row:1;grid-column:1;justify-self:center;text-align:center;white-space:normal
+  }
+  .team-builder:not(.party-formation)>.client-titlebar a{justify-self:center;max-inline-size:100%;min-block-size:2.75rem}
+  .team-builder .team-members{grid-template-columns:minmax(0,1fr)}
+  .team-builder .team-member{min-inline-size:0}
+  .party-compact-picker .party-picker-label{min-block-size:2.75rem;max-inline-size:100%;white-space:normal}
+  .team-builder .party-compact-input input{font-size:1rem;min-block-size:2.75rem}
+  .team-builder .party-compact-input>.party-field-remove-x{inline-size:2.5rem;block-size:2.5rem}
+  .team-builder .party-compact-input:has(>.party-field-remove-x:not([hidden])) input{padding-inline-end:2.75rem}
+  .team-builder:not(.party-formation)>.team-form .team-pick-row:has(>.party-compact-picker)>:is([data-party-member-stats],[data-party-truststones],[data-party-board]){
+    min-block-size:2.75rem;white-space:normal;text-overflow:clip
+  }
+  .team-builder .party-calc-stat-group dl>div{font-size:.83rem}
+  .team-builder .party-calc-stat-group dt{white-space:normal;overflow-wrap:anywhere}
+  .team-builder .party-calc-unit-stats>summary,.team-builder .team-loadout>summary{min-block-size:2.75rem;align-content:center}
+  .team-builder dialog:is(.party-pick-dialog,.formation-drawer,.party-board-dialog,.party-truststones-dialog,
+    .party-settings-dialog,.formation-overview-dialog,.party-ability-set-dialog,.party-import-dialog,.formation-name-dialog,.party-abilities-dialog):modal{
+    position:fixed;inset:0;margin:auto;inline-size:calc(100% - .5rem);max-inline-size:none;
+    max-block-size:calc(100dvh - .5rem);box-sizing:border-box
+  }
+  .team-builder dialog:is(.party-pick-dialog,.formation-drawer,.party-board-dialog,.party-truststones-dialog):modal{animation:none}
+  .team-builder dialog .client-modal-title{height:auto;min-height:0;flex-wrap:wrap}
+  .team-builder dialog .client-modal-title h2{min-inline-size:0;white-space:normal;overflow-wrap:anywhere}
+  .team-builder .party-pick-dialog>.client-modal-title h2{flex:1 1 9rem}
+  .team-builder .party-pick-dialog .picker-title-actions .button{white-space:normal}
+  .team-builder dialog :is(.button,select,input[type=search],input[type=number],input[type=text]){
+    min-block-size:2.75rem;max-inline-size:100%;box-sizing:border-box
+  }
+  .team-builder dialog :is(select,input[type=search],input[type=number],input[type=text],textarea){font-size:1rem}
+  .team-builder .party-pick-search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+  .team-builder .party-pick-search-row>label{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem}
+  .team-builder .party-pick-search-row>label>span{white-space:normal}
+  .team-builder .party-pick-search-row input{inline-size:100%}
+  .team-builder .party-pick-search-row>button{white-space:normal}
+  .team-builder .party-pick-dialog .party-pick-grid{grid-template-columns:minmax(0,1fr)}
+  .team-builder .party-pick-dialog:is([data-party-pick-slot="esper"],[data-party-pick-slot="card1"],[data-party-pick-slot="card2"]) .party-pick-body{
+    display:block;max-block-size:none;overflow:visible
+  }
+  .team-builder .party-pick-dialog:is([data-party-pick-slot="esper"],[data-party-pick-slot="card1"],[data-party-pick-slot="card2"]) .party-pick-grid{
+    max-block-size:none;overflow:visible;scrollbar-gutter:auto
+  }
+  .team-builder .party-pick-option{min-block-size:2.95rem}
+  .team-builder .party-dialog-footer{flex-wrap:wrap}
+}
+@media (max-width:600px) and (hover:none) and (pointer:coarse){
+  .team-builder .party-picker-key-hint,.team-builder .party-import-paste-actions>small{display:none}
+}
+
+/* Use SVG geometry so public hosting can disallow inline styles without hiding fills. */
+.formation-card .formation-core>div[data-rating-band]{position:relative;isolation:isolate;overflow:hidden}
+.formation-card .formation-core>div[data-rating-band] dt{background-color:rgb(38 26 19 / .59)}
+.formation-card .formation-meter{
+  position:absolute;inset:0;inline-size:100%;block-size:100%;z-index:-1;pointer-events:none
+}
+@media(forced-colors:active){
+  .formation-card .formation-meter{display:none}
+}
+
+
+.formation-card .formation-core dt:has(>.formation-stat-icon){
+  display:inline-flex;align-items:center;gap:.18rem;min-inline-size:0
+}
+.formation-card .formation-stat-icon{inline-size:1rem;block-size:1rem;flex:none;object-fit:contain}
+@media(max-width:600px){
+  .formation-card .formation-core dt:has(>.formation-stat-icon){gap:.12rem}
+  .formation-card .formation-stat-icon{inline-size:.875rem;block-size:.875rem}
+}
+
+.party-equipped-party-group+.party-equipped-party-group{margin-top:.45rem;padding-top:.35rem;border-top:1px solid #8f7457}
+.party-equipped-party-group h5{margin:.25rem 0 0;font-size:.78rem;color:#ecd7b4}
+.party-equipped-party-table{margin-top:.3rem;width:100%;table-layout:fixed;font-size:.82rem;border-collapse:collapse}
+.party-equipped-party-table :is(th,td){padding:.24rem 0;vertical-align:top;text-align:left;overflow-wrap:anywhere;border:0;border-bottom:1px solid #786249}
+.party-equipped-party-table .party-equipped-mode{width:5rem;padding-inline-start:.3rem;text-align:right;color:#ffe1a4}
+.party-equipped-party-table tr:last-child td{border-bottom:0}
+
+.party-card-shortcuts{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0}
+.party-card-shortcuts .button{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer}
+.party-card-shortcuts input{accent-color:#d1ad73}
+.party-card-shortcuts .button:has(:checked){border-color:#e2be7a;background:#544431}
+
+.party-pick-grid>[data-picker-load-more]{grid-column:1/-1;justify-self:center;min-height:2.3rem}
+
+/* Penetration provenance stays in the stat row and never opens a second modal. */
+.stats-piercing-provenance{font-size:inherit}
+.stats-piercing-provenance > summary{min-block-size:2rem;color:inherit;font-weight:700}
+.stats-piercing-provenance > summary span{display:inline-block;margin-inline-start:.27rem;color:#f4d392;font-size:.72rem;font-weight:500;text-decoration:underline;text-underline-offset:.15em}
+.stats-piercing-provenance > summary:focus-visible{outline:2px solid #f4d392;outline-offset:2px}
+.stats-piercing-provenance :is(p,li,dt,dd){font-size:.8rem;overflow-wrap:anywhere}
+.stats-piercing-provenance p{margin:.3rem 0}
+.stats-piercing-provenance li small{display:block;color:#e1c69a}
+.stats-piercing-provenance li b{margin-inline-start:.22rem;white-space:nowrap}
+.stats-piercing-totals{display:flex;flex-wrap:wrap;gap:.3rem .75rem;margin:.45rem 0}
+.stats-piercing-totals dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+
+.party-format-check > summary {display:list-item;cursor:pointer}
+.party-format-check [data-party-format-verdict] {margin-inline-start:.4rem;font-size:.88em;font-weight:600}
+.party-format-check[data-blocking="true"] [data-party-format-verdict] {color:#ffe0a5}
+.party-format-body > p {margin:.35rem 0}
+.party-format-body ul {margin:.3rem 0;padding-inline-start:1.2rem}
+.party-format-controls:not([hidden]) {display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .85rem}
+.party-format-controls label {display:flex;align-items:center;gap:.35rem}
+.party-format-controls input {width:7.5rem}
+.party-format-controls select {max-width:min(100%,16rem)}
+
+/* Five-slot Quest formations: readable cards rather than a compressed fifth column. */
+:is(.party-formation,.formation-overview-body) .formation-grid[data-formation-size="5"]{
+  grid-template-columns:minmax(0,1fr);align-items:start;gap:.65rem
+}
+@media (min-width:850px){
+  :is(.party-formation,.formation-overview-body) .formation-grid[data-formation-size="5"]{
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+}
+@media (min-width:1330px){
+  :is(.party-formation,.formation-overview-body) .formation-grid[data-formation-size="5"]{
+    grid-template-columns:repeat(6,minmax(0,1fr))
+  }
+  .formation-grid[data-formation-size="5"]>.formation-card{grid-column:span 2}
+  .formation-grid[data-formation-size="5"]>.formation-card:nth-child(4){grid-column:2/span 2}
+}
+.formation-grid[data-formation-size="5"]>.formation-card{
+  container:quest-formation-member / inline-size
+}
+:is(.party-formation,.formation-overview-body) .formation-grid[data-formation-size="5"]>.formation-card:has(.formation-quest-stat-breakdown){
+  grid-template-columns:minmax(6.7rem,.65fr) minmax(0,1.35fr);grid-template-rows:auto
+}
+.formation-grid[data-formation-size="5"] .formation-nameplate .formation-unit-name{
+  white-space:normal;max-inline-size:100%;overflow-wrap:break-word
+}
+.formation-grid[data-formation-size="5"] .formation-right :is(.formation-ability-report,.formation-slots) :is(small,button){
+  white-space:normal;overflow-wrap:break-word;word-break:normal
+}
+.formation-grid[data-formation-size="5"] .formation-right .formation-ability-report>div{
+  grid-template-columns:minmax(3.3rem,max-content) minmax(0,1fr)
+}
+.formation-grid[data-formation-size="5"] .formation-action-footer{
+  justify-content:flex-start;gap:.32rem .45rem
+}
+.formation-grid[data-formation-size="5"] .formation-action-footer .formation-loadout-actions{margin-inline-start:0;justify-content:flex-start}
+.formation-grid[data-formation-size="5"] .formation-action-footer .formation-card-actions :is(button,a){font-size:.82rem;padding-inline:.42rem}
+.formation-card .formation-quest-summary{
+  display:grid;gap:.2rem;margin:0;min-inline-size:0;font-size:.85rem;
+  font-variant-numeric:tabular-nums
+}
+.formation-quest-summary>div{
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.1rem .35rem;
+  padding:.21rem .32rem;border:1px solid #8a7552;border-radius:.15rem;background:#403327;color:#fff2ce
+}
+.formation-quest-summary :is(dt,dd){margin:0}
+.formation-quest-summary dd{margin-inline-start:auto;font-weight:700}
+.formation-quest-stat-breakdown{
+  grid-column:1/-1;min-inline-size:0;align-self:start;border:1px solid #8a7552;border-radius:.17rem;
+  background:#403327;color:#fff2ce
+}
+.formation-quest-stat-breakdown>summary{cursor:pointer;padding:.48rem .62rem;font-size:.87rem}
+.formation-quest-stat-breakdown>summary:focus-visible{outline:2px solid #f4d48e;outline-offset:2px}
+.formation-quest-stat-breakdown>div{display:grid;gap:.27rem;padding:0 .43rem .43rem}
+.formation-quest-stat-breakdown .formation-stats-divider{inline-size:100%}
+.formation-grid[data-formation-size="5"] .formation-quest-stat-breakdown .formation-core>div{
+  display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;font-size:.8rem
+}
+.formation-grid[data-formation-size="5"] .formation-quest-stat-breakdown .formation-core :is(dt,dd,small){
+  white-space:normal;overflow-wrap:break-word
+}
+.formation-grid[data-formation-size="5"] .formation-quest-stat-breakdown .formation-core dd{margin-inline-start:auto}
+@container quest-formation-member (max-width:22rem){
+  .formation-grid[data-formation-size="5"] .formation-right .formation-ability-report>div{grid-template-columns:minmax(0,1fr)}
+}
+@container quest-formation-member (max-width:17.75rem){
+  .formation-grid[data-formation-size="5"] .formation-left,.formation-grid[data-formation-size="5"] .formation-right{grid-column:1/-1}
+  .formation-grid[data-formation-size="5"] .formation-quest-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

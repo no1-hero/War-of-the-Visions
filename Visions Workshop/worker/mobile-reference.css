@@ -1,0 +1,146 @@
+/* PfM for public reference pages. Desktop keeps the existing control layout. */
+@media (max-width:600px) {
+  .reference-catalog,
+  .reference-catalog .listing,
+  .reference-catalog :is(.reference-catalog-filters,.vc-main-controls,.gear-filter-grid,.reference-catalog-status) {
+    min-inline-size:0;
+  }
+  .reference-catalog :is(.reference-catalog-filters,.vc-main-controls,.gear-filter-grid) :is(input:not([type=checkbox],[type=radio],[type=hidden]),select) {
+    inline-size:100%;min-inline-size:0;max-inline-size:100%;min-block-size:2.75rem;
+    box-sizing:border-box;font-size:1rem;
+  }
+  .reference-catalog :is(.reference-catalog-filters,.reference-catalog-status,.catalog-compare-tray) {
+    margin-block:.4rem;
+  }
+  .reference-catalog .reference-catalog-filters {padding:.5rem;gap:.4rem}
+  .reference-catalog .reference-catalog-filters label {font-size:.875rem;overflow-wrap:anywhere;min-inline-size:0}
+  .reference-catalog .reference-catalog-filters[data-mobile-reference] {
+    grid-template-columns:minmax(0,1fr) auto;align-items:start;
+  }
+  .reference-catalog [data-mobile-reference] .vc-main-controls {
+    grid-column:1/-1;grid-template-columns:minmax(0,1fr);
+  }
+  .reference-catalog [data-mobile-reference] .vc-main-controls>label {
+    display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.5rem;
+  }
+  .reference-catalog [data-mobile-reference] [data-mobile-relocated] {display:none}
+  .reference-catalog .reference-mobile-filters {grid-column:1;min-inline-size:0}
+  .reference-catalog .reference-mobile-filters[open] {grid-column:1/-1}
+  .reference-catalog .reference-mobile-filters>summary {
+    box-sizing:border-box;min-block-size:2.75rem;align-content:center;padding:.4rem .6rem;
+    color:#ffedcc;background:#4c3d2d;border:1px solid #a48a62;border-radius:4px;
+    font-size:.875rem;font-weight:650;cursor:pointer;
+  }
+  .reference-catalog .reference-mobile-filter-body {display:grid;gap:.5rem;margin-block-start:.45rem}
+  .reference-catalog .reference-mobile-filter-body .gear-filter-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;
+  }
+  .reference-catalog .reference-mobile-filter-body :is(fieldset,.gear-filter-note) {margin-block:0;min-inline-size:0}
+  .reference-catalog .reference-mobile-filter-body :is(.materia-position-tabs,.esper-filters) {margin:0}
+  .reference-catalog .reference-mobile-filter-body .materia-position-tabs {
+    display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.18rem;
+  }
+  .reference-catalog .reference-mobile-filter-body .materia-position-tabs .button {
+    min-inline-size:0;padding-inline:.18rem;
+  }
+  .reference-catalog .reference-mobile-filter-body :is(.roster-choice,.vc-job-options label,.vc-job-logic label,.materia-form-filters label) {min-block-size:2.75rem}
+  .reference-catalog .reference-mobile-filter-body .roster-choice {min-inline-size:2.75rem}
+  .reference-catalog [data-mobile-reference] .filter-actions {justify-self:end}
+  .reference-catalog :is(.filter-actions,.vc-rarity-jump,.effect-guide-pages,.catalog-compare-tray) :is(.button,button),
+  .reference-catalog :is(.vc-rarity-jump,.effect-guide-jump)>a {
+    box-sizing:border-box;min-block-size:2.75rem;align-content:center;font-size:.875rem;
+  }
+  .reference-catalog :is(.reference-catalog-status,.catalog-compare-tray header) {
+    gap:.26rem .5rem;align-items:center;
+  }
+  .reference-catalog .reference-catalog-status>span {font-size:.82rem;line-height:1.35}
+  .reference-catalog .catalog-compare-tray {padding:.46rem}
+  .reference-catalog .catalog-compare-tray header>div {flex:1 1 9rem;min-inline-size:0}
+  .reference-catalog .catalog-compare-tray h2 {font-size:1rem}
+  .reference-catalog .catalog-compare-tray p {font-size:.84rem;line-height:1.32}
+  .reference-catalog .workshop-active-filters button {
+    min-block-size:2.75rem;white-space:normal;overflow-wrap:anywhere;text-align:start;
+  }
+  .reference-catalog .catalog-compare-list>li {max-inline-size:100%}
+  .reference-catalog .catalog-compare-list button {white-space:normal;overflow-wrap:anywhere;text-align:start}
+  .reference-catalog .catalog-pin {
+    box-sizing:border-box;min-block-size:2.75rem;white-space:normal;text-align:center;line-height:1.18;
+  }
+  .reference-catalog:not(.catalog-compact-mode) .catalog-pin {inline-size:100%}
+  .reference-catalog.catalog-compact-mode .catalog-compare-row {
+    grid-template-columns:minmax(0,1fr) auto;gap:.3rem;padding:.26rem;
+  }
+  .reference-catalog.catalog-compact-mode .catalog-pin {max-inline-size:5.3rem;padding-inline:.25rem}
+  .reference-catalog :is(.equipment-grid,.esper-catalog-grid) {grid-template-columns:minmax(0,1fr);gap:.6rem}
+  .reference-catalog:not(.catalog-compact-mode) .vc-catalog-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reference-catalog .vc-catalog-tile h3 {font-size:.93rem;line-height:1.23}
+  .reference-catalog .vc-tile-art {height:clamp(4.4rem,24vw,6.5rem)}
+  .reference-catalog .vc-tile-art .catalog-thumbnail {max-block-size:100%}
+  .reference-catalog .equipment-tile {grid-template-columns:3.4rem minmax(0,1fr);gap:.45rem}
+  .reference-catalog .esper-max-stats {grid-template-columns:repeat(4,minmax(0,1fr))}
+  .reference-catalog .effect-guide-card p {font-size:.925rem}
+  .reference-catalog .effect-guide-card-heading {align-items:start}
+  .reference-catalog :is(.materia-stone,.materia-perk,.effect-guide-sources,.effect-guide-scope)>summary {
+    box-sizing:border-box;min-block-size:2.75rem;align-content:center;
+  }
+  .reference-catalog .reference-inline-groups>span {max-inline-size:100%;white-space:normal;overflow-wrap:break-word}
+  .reference-catalog :is(.catalog-compare-table,.esper-board-scroll),.catalog-try-dialog .catalog-compare-table {
+    max-inline-size:100%;overflow-x:auto;overscroll-behavior-inline:contain;
+  }
+  /* Keep the statistic name in view while the player pans between builds. */
+  .reference-catalog .catalog-compare-table tr>th:first-child {
+    position:sticky;inset-inline-start:0;z-index:1;background:#3d3026;
+    min-inline-size:5.25rem;max-inline-size:7rem;overflow-wrap:anywhere;
+  }
+  .catalog-try-dialog {
+    inline-size:calc(100% - .55rem);max-block-size:calc(100dvh - .55rem);padding:.55rem;
+    overscroll-behavior:contain;overflow-y:auto;
+  }
+  .catalog-try-dialog>header {position:sticky;inset-block-start:0;background:#45392e;align-items:center;z-index:1}
+  .catalog-try-dialog>header h2 {font-size:1.1rem;overflow-wrap:anywhere}
+  .catalog-try-dialog :is(button,select,.button) {min-block-size:2.75rem;font-size:1rem}
+  .catalog-try-dialog .catalog-try-options>label {flex:1 1 8rem}
+}
+@media (max-width:350px) {
+  .reference-catalog [data-mobile-reference] .vc-main-controls>label {grid-template-columns:minmax(0,1fr);gap:.18rem}
+  .reference-catalog .reference-mobile-filter-body .gear-filter-grid {grid-template-columns:minmax(0,1fr)}
+  .reference-catalog .esper-max-stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Reference pages use the viewport for results, not for stretching a sentence
+   or a filter row. Keep the same visual landmarks across every catalog. */
+.workshop-reference .reference-catalog>.listing{
+  max-inline-size:92rem;margin-inline:auto;min-inline-size:0;
+}
+.reference-catalog .reference-catalog-filters{
+  align-content:start;border-color:#9b805bb3;
+}
+.reference-catalog .reference-catalog-status{
+  align-items:start;padding:.38rem 0 .45rem;border-bottom:1px solid #a68a605e;
+}
+.reference-catalog .reference-catalog-status [data-roster-count]{
+  color:#fff0cc;font-weight:720;font-variant-numeric:tabular-nums;
+}
+.reference-catalog :is(.reference-catalog-status>span,.reference-catalog-note,.gear-filter-note){
+  max-inline-size:70ch;line-height:1.4;overflow-wrap:break-word;
+}
+.reference-catalog :is(.vc-rarity-jump,.effect-guide-jump)>a:focus-visible{
+  outline:2px solid #ffd995;outline-offset:2px;
+}
+.reference-catalog .workshop-active-filters:not([hidden]){
+  align-items:center;margin-block:.4rem;
+}
+@media(max-width:600px){
+  .reference-catalog .reference-catalog-status{
+    justify-content:start;align-items:baseline;gap:.15rem .55rem;
+  }
+  .reference-catalog .reference-catalog-status>span{flex-basis:100%}
+  .reference-catalog [data-mobile-reference]>:is(.vc-discovery,.vc-featured,.workshop-active-filters){grid-column:1/-1}
+  .reference-catalog .reference-catalog-filters[data-mobile-reference] .filter-actions{
+    grid-column:2;align-self:start;justify-content:end;
+  }
+  .reference-catalog .reference-catalog-filters[data-mobile-reference]:has(.reference-mobile-filters[open]) .filter-actions{
+    grid-column:1/-1;
+  }
+  .reference-catalog .reference-catalog-filters .filter-actions :is(a,button){min-block-size:2.75rem}
+}

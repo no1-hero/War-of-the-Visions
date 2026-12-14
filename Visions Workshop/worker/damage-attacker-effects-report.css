@@ -1,0 +1,12 @@
+.damage-attacker-chip-report:not([hidden]){display:grid;gap:.37rem;margin:.55rem 0;padding:.55rem .65rem;border:1px solid var(--damage-rule);border-radius:.4rem;background:var(--damage-inset);min-width:0}
+.damage-attacker-chip-report h3{font:700 .88rem/1.2 system-ui,sans-serif;margin:0;padding:0;border:0;background:none;color:var(--damage-accent,#ffe7a4)}
+.damage-attacker-chip-list{display:flex;flex-wrap:wrap;gap:.28rem .35rem;margin:0;padding:0;list-style:none}
+.damage-attacker-chip{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:.23rem;padding:.2rem .4rem;border:1px solid #a58a61;border-radius:.26rem;background:#473829;color:#ffebbc;font:.76rem/1.2 system-ui,sans-serif;max-inline-size:100%;overflow-wrap:anywhere}
+.damage-attacker-chip[data-kind="resistance"]{color:#d9eddf;border-color:#6a9d85;background:#274238}
+.damage-attacker-chip[data-kind="survival"]{color:#efe2ff;border-color:#ad95cc;background:#3e3451}
+.damage-attacker-chip[data-kind="power"]{color:#e7f0bf;border-color:#889e57;background:#3b4629}
+.damage-attacker-chip[data-reference]{border-style:dashed}
+.damage-attacker-chip small{font-size:.67rem;color:inherit;opacity:.86}
+.damage-result .damage-attacker-more{margin:.05rem 0 0}
+.damage-result .damage-attacker-more summary{background:none;border:0;padding:.25rem 0;color:#e8d3aa;font-size:.75rem}
+.damage-attacker-more[open] .damage-attacker-chip-list{margin-top:.2rem}

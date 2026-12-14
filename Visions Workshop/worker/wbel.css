@@ -1,0 +1,88 @@
+.wbel-content,.wbel-check{max-inline-size:64rem;margin-inline:auto;padding:.75rem 1rem}
+.wbel-check{width:100%;box-sizing:border-box;border:1px solid var(--line,#695a44);border-radius:.35rem}
+.wbel-links,.wbel-check-heading,.wbel-flex-controls,.wbel-battle-units,.wbel-roster-links{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wbel-check-heading strong{margin-inline-start:auto}
+.wbel-battle-units{list-style:none;padding:0;margin:.5rem 0}
+.wbel-battle-units li{font-size:.86rem;border:1px solid currentColor;border-radius:.3rem;padding:.2rem .45rem}
+.wbel-check p{margin:.5rem 0}
+.wbel-check details{border-top:1px solid var(--line,#695a44);padding-top:.55rem}
+.wbel-check summary{cursor:pointer}
+.wbel-core-slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.5rem;margin-block:.75rem}
+.wbel-core-slots label{display:grid;min-inline-size:0;gap:.25rem}
+.wbel-core-slots select{min-width:0;width:100%}
+.wbel-flex-controls input{width:8rem}
+.wbel-rules dt{font-weight:700;margin-top:.8rem}
+.wbel-rules dd{margin:.2rem 0 .75rem;max-width:56ch}
+.wbel-roster-links{padding-inline:.7rem}
+@media(max-width:540px){.wbel-check-heading strong{margin-inline-start:0}.wbel-content,.wbel-check{padding:.55rem}}
+.wbel-draft h2,.wbel-draft h3{margin:.85rem 0 .45rem}
+.wbel-draft-bar,.wbel-draft-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin-block:.75rem}
+.wbel-draft-bar{justify-content:space-between;border:1px solid var(--line,#695a44);border-inline-start:4px solid #6bd6b9;padding:.7rem}
+.wbel-draft-board{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1rem}
+.wbel-draft-board>section{min-inline-size:0;border:1px solid var(--line,#695a44);padding:.8rem}
+.wbel-draft input,.wbel-draft select{max-inline-size:100%}
+.wbel-draft button:enabled{cursor:pointer}
+.wbel-draft button:disabled{opacity:.65}
+.wbel-draft-pool{list-style:none;margin:0;padding:0}
+.wbel-draft-pool li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:.45rem;border-block-start:1px solid var(--line,#695a44);padding:.42rem 0}
+.wbel-draft-pool small{display:block;overflow-wrap:anywhere}
+.wbel-draft-ban{font-size:.82rem;color:#ff9e9e}
+.wbel-draft-meters label{display:grid;grid-template-columns:7rem 1fr;gap:.45rem;align-items:center}
+.wbel-draft-meters progress{max-inline-size:100%;accent-color:#6bd6b9}
+@media(max-width:740px){.wbel-draft-board{grid-template-columns:minmax(0,1fr)}.wbel-draft-board>section+section{grid-row:1}}
+.wbel-page>.client-titlebar{text-align:center}
+.wbel-page>.client-titlebar .workshop-page-lead{margin-inline:auto}
+.wbel-formation .wbel-check{margin-block:.75rem}
+.wbel-banned-overlay{position:absolute;z-index:2;inset-block-start:38%;inset-inline:12%;text-align:center;background:#2b1822;color:#ffd1d8;border:1px solid #fa9daf;padding:.35rem;border-radius:.3rem;font-weight:750;pointer-events:none}
+.wbel-banned-unit .roster-portrait{position:relative}
+.wbel-organizer>section{margin-block:1rem;padding:.8rem 1rem;border:1px solid var(--line,#695a44);border-radius:.35rem}
+.wbel-organizer h2{margin:.1rem 0 .45rem}
+.wbel-organizer-cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.65rem;list-style:none;margin:.65rem 0;padding:0}
+.wbel-organizer-cases>li{border:1px solid var(--line,#695a44);padding:.65rem;min-width:0}
+.wbel-organizer-cases p{margin:.35rem 0}
+.wbel-draft-seat-name{display:inline-flex;align-items:center;gap:.35rem;flex-wrap:wrap;margin:.35rem}
+.wbel-draft-seat-name input{width:10rem}
+.wbel-draft [data-draft-capacity]{font-size:.9rem;margin-block:.5rem}
+.wbel-evidence-table{min-width:0;max-width:52rem;overflow-x:auto}
+.wbel-evidence-table table{border-collapse:collapse;width:100%;text-align:start}
+.wbel-evidence-table caption{text-align:start;font-weight:650;margin-block:.5rem}
+.wbel-evidence-table td,.wbel-evidence-table th{padding:.45rem;border-block-end:1px solid var(--line,#695a44);text-align:start;vertical-align:top}
+.wbel-evidence-table img{vertical-align:text-bottom}
+.wbel-pen-source{display:block;margin-block-start:.22rem;color:var(--workshop-muted);font-size:.78rem;line-height:1.35;overflow-wrap:anywhere}
+/* Keep headings centered while leaving body copy easy to scan. */
+.workshop-shell .wbel-page .client-titlebar{text-align:center;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center}
+.wbel-page .client-titlebar .workshop-page-lead{margin-inline:auto;max-width:62ch}
+.wbel-public-notice{max-width:min(100% - 2rem,40rem);margin:1.25rem auto;padding:1.25rem;border:1px solid #7d684e;border-radius:.65rem;background:#27231f;color:#faf0dd}
+.wbel-public-notice h2,.wbel-public-notice p{color:inherit!important}
+.wbel-public-notice h2{font-size:1.2rem;margin:0 0 .55rem}
+.wbel-organizer>section{background:#27231f;color:#faf0dd;border-color:#89704b}
+.workshop-unified .wbel-organizer>section :is(h2,h3,p,caption,th,td,li){color:#faf0dd}
+.workshop-unified .wbel-organizer>section a{color:#fbd591;text-decoration:underline;text-underline-offset:.15em}
+.wbel-organizer>section p{max-width:70ch}
+.wbel-organizer :is(a,button,select):focus-visible{outline:2px solid #fbd591;outline-offset:3px}
+.workshop-shell .formation-heading-copy.wbel-heading-copy{text-align:center;inline-size:100%}
+.workshop-shell .wbel-heading-copy .workshop-page-lead{margin-inline:auto}
+.wbel-page .wbel-plain-lead{margin:.5rem .7rem;font-size:.95rem}
+
+.wbel-evidence-table .wbel-pen-total{text-align:end;font-variant-numeric:tabular-nums;font-weight:700}
+
+/* WBEL landing page: title stays separate from the centered content surface. */
+.workshop-shell.workshop-unified #workshop-content .wbel-main-panel {
+  box-sizing: border-box;
+  inline-size: calc(100% - 2 * clamp(.65rem, 3vw, 1.5rem));
+  max-inline-size: 64rem;
+  margin: clamp(.75rem, 3vw, 1.5rem) auto;
+  padding: clamp(.85rem, 3vw, 1.75rem);
+  background: var(--workshop-panel, #27231f);
+  color: var(--workshop-ink, #faf0dd);
+  border: 1px solid var(--workshop-divider, #7d684e);
+  border-radius: .65rem;
+  text-align: center;
+}
+.wbel-main-panel .wbel-links { justify-content: center; }
+.wbel-main-panel dd,
+.wbel-main-panel .team-footnote,
+.wbel-main-panel.wbel-public-notice p {
+  max-inline-size: 65ch;
+  margin-inline: auto;
+}
