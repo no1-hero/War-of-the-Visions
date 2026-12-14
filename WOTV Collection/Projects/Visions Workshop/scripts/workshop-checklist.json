@@ -5,6 +5,7 @@
     {"label":"Partial actions","state":"Needs confirmation","detail":"Codex: match Devout's Debuff Resistance to the ledger. Confirm with Hero how type 363 affects incoming debuffs and check for overlap with Himmel before implementing."},
     {"label":"Blocked actions and integration","state":"Last assignment","detail":"Himmel owns the blocked queue and full roster audit after integration. Confirm the current branch before merging. No separate Business workspace assignment recorded."},
     {"label":"Build and audit","state":"Verified locally","detail":"December 12 audit, pass 114: all 4,975 smoke checks passed. A fresh roster audit is pending. Baseline d69b1ab. The 64-bit Node 24 build, Protective Ward payment and immunity checks, and Boost checks passed."},
+    {"label":"Unit pages","state":"Verified locally","detail":"Spikes reflect, mitigation and duration checked for 63 grants across 59 Duel units."},
     {"label":"After Map Browser","state":"Queued","detail":"Other Workshop checks, then the single Calculator release, then Story of Steel combat and timing."}
   ]
 }

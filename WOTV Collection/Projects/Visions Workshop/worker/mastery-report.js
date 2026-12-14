@@ -529,6 +529,13 @@ function archiveAbilityValues(ability,skills,effects,links,mastery){
     const key=JSON.stringify([scope,label,value,turns,kind]);
     if(!out.has(key))out.set(key,{scope,label,value,turns,kind});
   };
+  function addSpikes(scope,b){
+    const lane={1:'Physical & Magic',2:'Physical',3:'Magic'}[b?.tar];
+    if(!lane||![9,11].includes(b.type)||!Number.isFinite(b.eref)||!Number.isFinite(b.ecut)||!(b.val>0))return false;
+    const hits=b.type===9?' · '+b.val+(b.val===1?' hit':' hits'):'';
+    add(scope,lane+' Spikes',b.eref+'% reflect · '+b.ecut+'% mitigation'+hits,b.type===11?b.val:null,'barrier');
+    return true;
+  }
   const hpTiming=archiveDamageThreshold(ability.description)?.text;
   const uses=(n)=>Number.isInteger(n)&&n>0&&n<100?(n===1?' · once':' · up to '+n+' triggers'):'';
   function extract(id,buff,audience,context=[],depth=0,seen=new Set()){
@@ -597,13 +604,12 @@ function archiveAbilityValues(ability,skills,effects,links,mastery){
           const linkedAudience=child.data.target===0&&[514,551,558].includes(type)?audience:
             child.data.target===0?'Self':child.data.target===10?'Allies':child.data.target===11?'Enemies':audience;
           const linkedScope=[...ctx,linkedAudience].join(' · '), barrier=child.data.barrier, reflect=child.data.reflec;
-          let structural=false;
-          if(barrier&&[1,3,5,9].includes(barrier.type)){
+          let structural=addSpikes(linkedScope,barrier);
+          if(barrier&&[1,3,5].includes(barrier.type)){
             const lane={1:'All-damage',2:'Physical',3:'Magic'}[barrier.tar];
-            const label=barrier.type===9?(lane?lane+' Spikes':'Spikes'):
-              barrier.type===1?'Reaction damage reduction':(lane?lane+' barrier':'Damage barrier');
+            const label=barrier.type===1?'Reaction damage reduction':(lane?lane+' barrier':'Damage barrier');
             const strength=Number.isFinite(barrier.ecut)?barrier.ecut+'% reduction':'';
-            const limit=barrier.type===3||barrier.type===9?barrier.val+' charges':'';
+            const limit=barrier.type===3?barrier.val+' charges':'';
             const chance=type===523&&Number.isFinite(child.data.eff_rate1)?child.data.eff_rate1+'% base activation rate':'';
             const parts=[strength,limit,chance].filter(Boolean);
             if(parts.length){add(linkedScope,label,parts.join(' · '),barrier.type===5?barrier.val:null,'barrier');structural=true;}
@@ -700,7 +706,7 @@ function archiveAbilityValues(ability,skills,effects,links,mastery){
     if(b.type===2&&Number.isFinite(b.elife)&&scope)add(who,scope+' barrier',b.elife.toLocaleString('en-US')+' total damage absorbed',null,'barrier');
     else if([3,5].includes(b.type)&&Number.isFinite(b.ecut)&&b.val>0&&scope)
       add(who,scope+' barrier',b.ecut+'% reduction'+(b.type===3?' · '+b.val+(b.val===1?' hit':' hits'):''),b.type===5?b.val:null,'barrier');
-    else gap(who,'Barrier details unavailable');
+    else if(!addSpikes(mastery?'Self':who,b))gap(who,'Barrier details unavailable');
   }
   if(d.reflec?.type===3&&Number.isInteger(d.reflec.ecnt)&&d.reflec.ecnt>0&&Number.isInteger(d.reflec.turn)&&d.reflec.turn>0){
     add(sourceScope('target'),'Reflect',d.reflec.ecnt+(d.reflec.ecnt===1?' spell':' spells'),d.reflec.turn,'status');

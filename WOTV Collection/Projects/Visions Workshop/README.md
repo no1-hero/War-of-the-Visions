@@ -242,3 +242,7 @@ Clearing the filter restores ordinary equipment browsing.
 ### Offline Rework Tracker
 
 On IPv4 loopback, scripts/offline.mjs reads scripts/workshop-checklist.json on each tracker request. The first item is the visible priority. Remaining items expand under Workshop checklist. Update the counts and date after a full audit. Refresh for JSON edits. For worker changes rebuild with 64-bit Node 24 using node worker/build.mjs, then restart the offline server. Restart after editing the server itself. No hosted write is required.
+
+### Unit Spikes values
+
+Ability Effects uses the resolved barrier record for direct and triggered Spikes. Types 9 and 11 use hits and turns respectively. Target 1 covers physical and magic, 2 physical, 3 magic. Display max-rank eref and ecut as separate percentages. Run node scripts/check-dossier-spikes.mjs after rebuilding. This checks page values, not simulator parity.
