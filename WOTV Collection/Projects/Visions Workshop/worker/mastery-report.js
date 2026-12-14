@@ -662,6 +662,14 @@ function archiveAbilityValues(ability,skills,effects,links,mastery){
             [...ctx,...(type===509&&child.data?.timing===1?['Before damage']:type===509&&child.data?.timing===2?['On hit']:[])],depth+1,trail);
         }else if(skills[linkedId]){
           const child=skills[linkedId];
+          // The child resource field is zero. Use the same verified KO curve as Map Browser.
+          const ko=type===516&&mapKoRecovery(ability,skills,effects).find(x=>x.sourceId===id&&x.linkedId===linkedId);
+          if(ko){
+            const label=ko.pool?ko.pool.toUpperCase()+' recovery':ko.op==='raise-ct'?'CT gain':'HP recovery';
+            const unit=ko.unit==='maxhp'?'% of Max HP':ko.unit==='mag'?'% MAG modifier':'';
+            add('On enemy KO · Self',label,ko.perEnemy+unit+' per enemy (max '+ko.maxEnemies+')',null,'healing');
+            continue;
+          }
           if(abilityDamageModifier(child.data)!=null)add([...ctx,audience].join(' · '),'Damage modifier',abilityDamageModifier(child.data)+'%',null,'damage');
           const linkedAudience=child.data.target===0&&[514,551,558].includes(type)?audience:
             child.data.target===0?'Self':child.data.target===10?'Allies':child.data.target===11?'Enemies':audience;
