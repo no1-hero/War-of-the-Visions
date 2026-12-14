@@ -51,3 +51,4 @@ For routine requests, lead with the result and include only relevant evidence, l
 Record new standing project instructions and corrections from the user in this file as they arise. Preserve unrelated guidance, avoid duplicate rules, and tell the user whenever AGENTS.md is updated. Keep one-time tasks and changing progress in the Rework Tracker.
 
 For unit and ability lookups, assume level 140, full EX progression, Transcendence and Dream Enhancement unlocked for every unit unless the user specifies otherwise. Report only the final applicable ability version. Resolve replacements before counting effects, retain distinct unit variants and flag conditional or mode-specific effects. Do not count superseded base skills separately.
+The current default battle format is Duel. Include general, Duel-only and shared effects that apply in Duel in one roster. Exclude effects restricted to other modes unless the user asks for them.
