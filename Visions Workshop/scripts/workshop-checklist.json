@@ -1,0 +1,10 @@
+{
+  "updated": "December 13, 2026",
+  "items": [
+    {"label":"Map Browser","state":"First priority","detail":"December 12 audit, pass 114: 2,055 fully modeled, 1,130 partial and 160 blocked out of 3,345 actions. All 4,975 smoke checks passed. A fresh roster audit is pending."},
+    {"label":"Partial actions","state":"Needs confirmation","detail":"Codex: match Devout's Debuff Resistance to the ledger. Confirm with Hero how type 363 affects incoming debuffs and check for overlap with Himmel before implementing."},
+    {"label":"Blocked actions and integration","state":"Last assignment","detail":"Himmel owns the blocked queue and full roster audit after integration. Confirm the current branch before merging. No separate Business workspace assignment recorded."},
+    {"label":"Windows build","state":"Verified locally","detail":"Baseline d69b1ab. The 64-bit Node 24 build, Protective Ward payment and immunity checks, and Boost checks passed."},
+    {"label":"After Map Browser","state":"Queued","detail":"Other Workshop checks, then the single Calculator release, then Story of Steel combat and timing."}
+  ]
+}
