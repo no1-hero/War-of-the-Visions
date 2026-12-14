@@ -16,8 +16,9 @@ const entries=region=>[...region.matchAll(/data-rework-entry="([^"]+)"/g)].map(m
 assert.deepEqual(entries(section(html,'playtest')),[tests[0],tests[1],...custom,...tests.slice(2)]);
 assert.match(section(html,'playtest'),/Gladiolus[\s\S]*Custom kit[\s\S]*Ignis[\s\S]*Custom kit/);
 assert.doesNotMatch(html,/id="ffxv-custom"/);
-assert.match(section(html,'current-design-focus'),/Current Design Focus[\s\S]*WBEL[\s\S]*Aranea[\s\S]*href="\/matchup-lab"/);
-assert.ok(html.indexOf('id="current-design-focus"')<html.indexOf('id="roadmap"'));
+// WBEL is excluded from the public planning view.
+assert.doesNotMatch(html,/id="current-design-focus"|WBEL balance checks/);
+assert.ok(html.includes('id="workstreams"') && html.indexOf('id="workstreams"')<html.indexOf('id="roadmap"'));
 assert.equal(entries(html).length,9);
 for(const slug of tests)assert.match(html,new RegExp('href="/rework-tracker\\?proposal='+slug+'"'));
 for(const slug of custom)assert.match(html,new RegExp('href="/pages/'+slug+'"'));

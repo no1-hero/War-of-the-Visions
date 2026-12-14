@@ -22,11 +22,14 @@ const fetchPreview=labFile?privateLabFetch(fetchBase,await readLabRecipes(labFil
 async function localChecklist(html){
   const {updated,items}=JSON.parse(await readFile(new URL('./workshop-checklist.json',import.meta.url),'utf8'));
   const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-  const rows=items.map(({label,state,detail})=>
+  const [focus,...tasks]=items;
+  const rows=tasks.map(({label,state,detail})=>
     '<li><div class="rework-roadmap-info"><strong>'+escape(label)+'</strong> <small class="rework-roadmap-state">'+escape(state)+'</small></div><p>'+escape(detail)+'</p></li>'
   ).join('');
   return html.replace(/<h2 id="today-workshop-title">[\s\S]*?<\/section>/,()=>
-    '<h2 id="today-workshop-title">Workshop checklist</h2><p class="rework-compact-caption">Local copy &middot; Updated '+escape(updated)+'</p><ul class="rework-compact-list">'+rows+'</ul></section>');
+    '<div class="tracker-heading"><h2 id="today-workshop-title">'+escape(focus.label)+'</h2><small>Local &middot; '+escape(updated)+'</small></div>'+
+    '<p>'+escape(focus.detail)+'</p><div class="tracker-heading"><a href="/rework-tracker?system=map-job-coverage">View coverage by job</a>'+
+    '<details><summary>Workshop checklist ('+tasks.length+')</summary><ul class="rework-compact-list">'+rows+'</ul></details></div></section>');
 }
 
 createServer(async (incoming,outgoing)=>{

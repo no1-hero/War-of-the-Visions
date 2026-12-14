@@ -6,7 +6,7 @@ const DB={prepare(){return{bind(){return this},async first(){return null}}},asyn
 const hit=async path=>{const r=await worker.fetch(new Request('https://workshop.test'+path),{DB});assert.equal(r.status,200,path);return r.text();};
 const markup=await hit('/rework-tracker');
 for(const id of ['workstreams','planned-effort','actual-progress','release-timeline'])assert.match(markup,new RegExp('data-release-panel aria-labelledby="'+id+'-title"'));
-for(const legacy of ['current-design-focus','roadmap','playtest','guild-war-evidence'])assert.match(markup,new RegExp('id="'+legacy+'"'));
+for(const legacy of ['today-workshop','roadmap','playtest','guild-war-evidence'])assert.match(markup,new RegExp('id="'+legacy+'"'));
 assert.match(markup,/Next decision/);
 assert.match(markup,/Biggest blocker/);
 assert.doesNotMatch(markup,/<th scope="col">Owner<\/th>|data-release-owner-read|Owner not listed/);
@@ -15,7 +15,7 @@ assert.match(markup,/T−30/);
 assert.match(markup,/Launch day/);
 assert.match(markup,/3,345/);
 const snapshot=JSON.parse(await readFile('worker/map-coverage-page-data.json','utf8'));
-const staged=snapshot.source.startsWith('Staged');
+const staged=snapshot.source.startsWith('Staged') || snapshot.source.includes('simulator audit');
 if(staged) {
   assert.match(markup,/<th scope="row">Staged<\/th><td>3,345<\/td>/);
   assert.ok(markup.includes('<td>'+snapshot.totals[2].toLocaleString('en-US')+'</td>'));

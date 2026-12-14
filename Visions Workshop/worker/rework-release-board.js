@@ -25,8 +25,8 @@ function workshopReleaseWork(roadmap){
 }
 function workshopReleaseBoardIntro(){
   return '<section class="release-board-callouts" aria-label="Next decision and biggest blocker">'+
-    '<div><strong>Next decision</strong><p>Approve a target release date and what is in scope. Until then, the timeline is relative.</p></div>'+
-    '<div><strong>Biggest blocker</strong><p>Map Browser still has incomplete actions. Focused tests and a full audit are required before claiming parity.</p></div></section>';
+    '<div><strong>Next decision</strong><p>Confirm release scope and date to set the timeline.</p></div>'+
+    '<div><strong>Biggest blocker</strong><p>Complete the remaining Map Browser actions and rerun the roster audit.</p></div></section>';
 }
 function workshopReleaseWorkTable(rows,streams){
   return streams.map(([id,label])=>{
