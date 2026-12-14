@@ -519,6 +519,62 @@ function playerTriggeredEffect(row,skills,effects,source,description='',trail=ne
   return when+limit+': '+[...new Set(payload)].join('; ');
 }
 // Report confirmed numeric values separately from the localized prose.
+// Dossier-only translations. Keep simulation and original records unchanged.
+const dossierScalars={
+  181:'Bravery',182:'Faith',203:'DEF Debuff Res',204:'MAG Debuff Res',205:'SPR Debuff Res',
+  272:'Slash Attack Res Debuff Res',276:'Magic Attack Res Debuff Res',277:'All Attack Type Res Debuff Res',
+  339:'Lightning Res Piercing Rate',345:'Dark Res Piercing Rate',348:'Reaction Ability Activation Rate Down',
+  352:'Pierce Attack Evasion Rate',355:'Magic Attack Evasion Rate',361:'Missile Damage Limit',362:'Magic Damage Limit',
+  366:'Critical Dmg Res',367:'Buff Enhancement Rate Down',370:'Unit Attack Evasion Rate',371:'Area Attack Evasion Rate'
+};
+const dossierSeals={529:'Physical Barrier Destruction',531:'Barrier Destruction',538:'Debuffs',539:'Remove All Buffs',
+  540:'Courage Removal',541:'Reraise Removal',542:'Protect Removal',543:'Shell Removal',544:'Haste Removal',
+  553:'Follow-up Removal',557:'Spike Destruction',567:'HP Absorption'};
+const dossierStatuses={83:'AP Auto-Restore',95:'Haste',110:'Float',111:'Instant Death',112:'Quicken',124:'CT Change',
+  148:'Gradual Petrify',501:'HP Absorption',509:'Granted attack effects',512:'Follow-up',514:'HP threshold effects',
+  517:'Physical Damage Boost',518:'Magic Damage Boost',525:'Ally-triggered follow-up',526:'Aura',
+  534:'CT Up',535:'CT Down',536:'Physical Dmg Down',537:'Magic Dmg Down',551:'Damage threshold effects',
+  552:'Ally follow-up',558:'Effects triggered by multiple hits',565:'Physical Dmg Taken Up',566:'Magic Dmg Taken Up'};
+function dossierField(row,b){
+  const {type,calc,value,turns,tags,linkedId}=row;
+  if(linkedId)return;
+  const status=permanentAilments[type]?.[1]||(type===502?'Frostbite':null);
+  const known=Number.isFinite(value)&&value!==0;
+  if(calc===1&&known){
+    if(status)return [status+' Infliction Rate',signedAmount(value)];
+    if(dossierScalars[type])return [dossierScalars[type],[348,367].includes(type)?Math.abs(value)+'%':signedAmount(value)];
+  }
+  if(calc===3&&type===502&&known)return ['Frostbite Res',signedAmount(value)];
+  if(calc===31&&dossierStatuses[type])return ['Removes '+dossierStatuses[type],'Archive removal','removal'];
+  if(calc===40){
+    const name=dossierStatuses[type]||(dossierSeals[type]&&dossierSeals[type]+' Seal');
+    if(name)return ['Nullifies '+name,'Status protection','status'];
+  }
+  if(calc===11&&[82,83].includes(type)&&value>0){
+    const pool=type===83?'AP':'TP';
+    return [pool+' Auto-Restore',value+'% of Max '+pool,'healing'];
+  }
+  if(calc===20&&type===3&&value>0)return ['AP reduction','−'+value+' AP','imperil'];
+  if(calc===51&&type>=61&&type<=65&&value>0)return [spellAttackNames[type-60]+' Attack Res reduction',value+'% of resistance','imperil'];
+  if(calc!==30)return;
+  if(dossierSeals[type])return ['Seals '+dossierSeals[type],'Seal','status'];
+  const flag={114:'Perfect physical evasion',115:'Perfect magic evasion',116:'Guaranteed Hit',117:'Guaranteed Critical Hit',
+    111:'Instant Death',519:'Type Chain continues through target turn',520:'Element Chain continues through target turn'}[type];
+  if(flag)return [flag,Number.isFinite(b.rate)&&b.rate<=100?b.rate+'% base chance':'Granted','status'];
+  if(!known)return;
+  if(type===563)return ['Nullifies Remove All Buffs',value+(value===1?' time':' times'),'status'];
+  const percent={501:'HP Absorption',536:'Physical Dmg Down',537:'Magic Dmg Down',561:'Physical Dmg Taken Up for Wider Attack Area',
+    562:'Magic Dmg Taken Up for Wider Attack Area',565:'Physical Dmg Taken Up',566:'Magic Dmg Taken Up'}[type];
+  if(percent)return [percent,value+'%'];
+  if(tags.length!==1)return;
+  const tag=tags[0];
+  const killer={101:'Man Eater',102:'Esper Killer',106:'Plant Killer',109:'Aquatic Killer',110:'Machina Killer',111:'Spirit Killer',113:'Stone Killer'}[tag];
+  if(type===119&&tag>=2&&tag<=9)return [vcElements[tag-1]+' Killer',signedAmount(value)];
+  if([120,122,126,130].includes(type)&&killer)return [killer+({126:' on physical attacks',130:' on magic attacks'}[type]||''),signedAmount(value)];
+  if(type===144&&tag===401)return ['Man Eater',signedAmount(value)];
+  if(type===510&&tag===204)return ['Fennes Res',signedAmount(value)];
+  if(type===511&&tag===101)return ['Human Res',signedAmount(value)];
+}
 function archiveAbilityValues(ability,skills,effects,links,mastery){
   const out=new Map(), gaps=new Map(), d=ability.data;
   const gap=(where,label='Effect description unavailable')=>gaps.set(where+'\0'+label,(gaps.get(where+'\0'+label)??0)+1);
@@ -575,6 +631,12 @@ function archiveAbilityValues(ability,skills,effects,links,mastery){
           scope.push('Conditional');
       }
       const where=[...new Set([...scope,audience].filter(Boolean))].join(' · ');
+      const field=dossierField(row,b);
+      if(field){
+        const context=timing===4?'On critical hit · '+where:where;
+        add(context,field[0],field[1],turns,field[2]||'stat');
+        continue;
+      }
       if(linkedId&&!([364,365].includes(type)&&calc===1)){
         if(type===521&&calc===30&&/TP Consumption effect/.test(ability.description??'')){
           add(where,'TP Consumption','Spends additional TP to increase attack ability potency',turns,'stat');
@@ -703,7 +765,9 @@ function archiveAbilityValues(ability,skills,effects,links,mastery){
   if(d.barrier){
     const b=d.barrier, scope=['','Any damage','Physical','Magic'][b.tar]??'';
     const who=b.self===1||d.target===0?'Self':'Affected allies';
-    if(b.type===2&&Number.isFinite(b.elife)&&scope)add(who,scope+' barrier',b.elife.toLocaleString('en-US')+' total damage absorbed',null,'barrier');
+    if(b.type===1&&scope&&Number.isFinite(b.ecut))
+      add('On reaction · Self',scope+' damage reduction',b.ecut+'%',null,'barrier');
+    else if(b.type===2&&Number.isFinite(b.elife)&&scope)add(who,scope+' barrier',b.elife.toLocaleString('en-US')+' total damage absorbed',null,'barrier');
     else if([3,5].includes(b.type)&&Number.isFinite(b.ecut)&&b.val>0&&scope)
       add(who,scope+' barrier',b.ecut+'% reduction'+(b.type===3?' · '+b.val+(b.val===1?' hit':' hits'):''),b.type===5?b.val:null,'barrier');
     else if(!addSpikes(mastery?'Self':who,b))gap(who,'Barrier details unavailable');
