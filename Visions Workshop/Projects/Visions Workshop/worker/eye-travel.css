@@ -1,0 +1,58 @@
+/* Pass for Eye Travel: shorten the control-to-answer path, not the content. */
+.workshop-shell .workshop-page-lead{max-inline-size:68ch}
+.workshop-shell .workshop-search-context{gap:.24rem .7rem;max-inline-size:68ch}
+.workshop-shell .workshop-search-context a{margin-inline-start:0}
+.workshop-search-context .workshop-search-count{color:#f4ddb4;font-variant-numeric:tabular-nums}
+.workshop-search-page .workshop-jump-list a{align-content:start}
+.workshop-shell .reference-catalog .reference-catalog-status{
+  justify-content:flex-start;gap:.2rem .65rem;margin-block:.4rem;
+}
+.reference-catalog .reference-catalog-status>span{max-inline-size:64ch}
+.workshop-shell .reference-catalog .reference-catalog-filters :is(.vc-main-controls,.gear-filter-grid){
+  max-inline-size:61rem;
+}
+.workshop-shell .reference-catalog .effect-guide-summary{max-inline-size:58ch}
+.workshop-shell .roster-browser .roster-summary{margin-block:.36rem .45rem;font-variant-numeric:tabular-nums}
+@media(min-width:761px){
+  .workshop-shell .workshop-home-hero{grid-template-columns:minmax(0,max-content) minmax(0,1fr)}
+  .workshop-shell .workshop-home-actions{justify-items:start;text-align:start;justify-self:start;padding-inline-start:.35rem}
+  .workshop-shell .roster-browser [data-unit-filters]{
+    grid-template-columns:minmax(0,25rem) auto auto auto;
+    justify-content:start;
+  }
+}
+/* Keep lasting rules and exact-source links accessible without sitting between map and play. */
+.friend-map-selected-source{display:flex;align-items:baseline;flex-wrap:wrap;gap:.22rem .7rem}
+.friend-map-selected-source .friend-map-aliases{margin:0;text-align:start}
+.workshop-shell .friend-map-detail .friend-map-legend{max-inline-size:54ch;margin-inline:auto}
+.workshop-shell .map-turn-forecast-target .map-turn-forecast-health{font-variant-numeric:tabular-nums}
+.workshop-shell .map-turn-forecast-target{gap:.3rem .48rem}
+.workshop-shell .formation-matchup .lab-compare-actions{display:flex;align-items:start;gap:.3rem .6rem;flex-wrap:wrap;margin-block:.35rem}
+.workshop-shell .formation-matchup .lab-compare-actions>.formation-matchup-controls{margin:0;min-width:0}
+.workshop-shell .formation-matchup [data-lab-status]:empty{display:none}
+.workshop-shell .formation-matchup .formation-matchup-metrics{max-inline-size:31rem}
+.workshop-shell .formation-matchup .formation-matchup-linehead{
+  justify-content:flex-start;
+}
+.workshop-shell .formation-matchup .formation-matchup-focus{
+  justify-content:flex-start;gap:.45rem 1rem;
+}
+.workshop-shell .formation-matchup [data-lab-settings-summary]{max-inline-size:70ch;font-size:.9rem}
+.workshop-shell .formation-card .formation-unit-meta{justify-content:flex-start;gap:.3rem .65rem}
+.workshop-shell .formation-draft-status p:not([hidden]){max-inline-size:70ch}
+.workshop-shell .dossier-style .ability-description-copy{max-inline-size:66ch}
+.workshop-shell .dossier-style .client-inspector :is(.source-note,.unit-ability-desc){max-inline-size:70ch}
+.workshop-shell .rework-tracker .rework-filter{max-inline-size:46rem}
+.workshop-shell .rework-tracker .rework-roadmap-controls :is(#roadmap-filter-scope,#roadmap-results-count){max-inline-size:67ch}
+@media(max-width:600px){
+  .workshop-shell .reference-catalog .reference-catalog-status{row-gap:.12rem}
+  .workshop-shell .formation-matchup .lab-compare-actions>*{max-inline-size:100%}
+}
+
+/* Keep lookup and sorting centered with the Unit Browser filters. */
+@media(min-width:601px){
+  .workshop-shell .roster-browser:not(.wbel-page) [data-unit-filters]{
+    grid-template-columns:minmax(0,25rem) auto auto auto;
+    justify-content:center;
+  }
+}

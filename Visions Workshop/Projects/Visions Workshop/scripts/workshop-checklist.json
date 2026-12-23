@@ -1,0 +1,15 @@
+{
+  "updated": "December 13, 2026",
+  "items": [
+    {"label":"Offline merge","state":"6.16","detail":"Sites 624 merged locally. Spikes, tracker, release board and Protective Ward checks passed. Two navigation checks also fail on unmodified source."},
+    {"label":"Map Browser","state":"First priority","detail":"Staged ledger pass 119: 2,055 of 3,345 actions fully modeled (61.4%); 1,131 partial and 159 blocked. This is not a live coverage claim."},
+    {"label":"Partial actions","state":"Needs confirmation","detail":"Codex: match Devout's Debuff Resistance to the ledger. Confirm with Hero how type 363 affects incoming debuffs and check for overlap with Himmel before implementing."},
+    {"label":"Blocked actions and integration","state":"Last assignment","detail":"Himmel owns the blocked queue and full roster audit after integration. Confirm the current branch before merging. No separate Business workspace assignment recorded."},
+    {"label":"Build and audit","state":"Verified locally","detail":"The staged ledger records 4,976 smoke checks passed and none blocked at pass 119. A fresh roster audit on the current merged build is still pending. The earlier local Node 24 build, Protective Ward and Boost checks remain recorded."},
+    {"label":"Unit pages","state":"Verified locally","detail":"Spikes reflect, mitigation and duration checked for 63 grants across 59 Duel units."},
+    {"label":"Dossier effect labels","state":"Committed; QA pending","detail":"Checkpoint 4e9e0ed adds dossier-only labels and an unresolved-label audit; 1922725 adds on-KO recovery display. The current merged source also renders recovery from Map Browser rules. Run a fresh audit and spot-check the merged dossier before marking verified or drafting player-facing notes."},
+    {"label":"Valtoa MA3 opening aura","state":"Verified locally","detail":"Dec. 12 note-backed Wind Res +20 is mapped in the mastery API and dossier. Margritte retains the archived Ice Res +20. The deployed record and exact mode gates are pending. See the Dec. 12 reconciliation."},
+    {"label":"Design audit fixes","state":"Verified locally","detail":"Sampled axe findings cleared. Unit Browser search and count moved above advanced filters on mobile. Negotiated gzip and on-demand simulator loading reduced cold local LCP to 3.4–5.7 s. Valtoa forecast exclusions, keyboard TMR, navigation and Vision Card picker parity passed. Hosted field performance and screen-reader testing are pending."},
+    {"label":"After Map Browser","state":"Queued","detail":"Other Workshop checks, then the single Calculator release, then Story of Steel combat and timing."}
+  ]
+}

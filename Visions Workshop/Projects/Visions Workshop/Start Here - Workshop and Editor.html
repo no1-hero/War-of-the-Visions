@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visions Workshop | Local workspace</title>
+<style>
+:root{color-scheme:dark;font:17px/1.55 system-ui;background:#171510;color:#f4e8cf}body{max-width:44rem;margin:4rem auto;padding:0 1.25rem}h1{line-height:1.2}a{color:#f8d589}nav{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.5rem 0}nav a{border:1px solid #8f7445;padding:.6rem .9rem;border-radius:.4rem;text-decoration:none;background:#2a2419}a:focus-visible{outline:3px solid #f8d589;outline-offset:3px}small{color:#d5c7ae}
+</style>
+<main>
+<h1>Visions Workshop</h1>
+<p>One local workspace for the Workshop and the private Record Workbench. Both use the same server on port 4200.</p>
+<nav aria-label="Local tools"><a href="http://127.0.0.1:4200/">Open Workshop</a><a href="http://127.0.0.1:4200/_offline/wotv-record-workbench">Open Record Workbench</a></nav>
+<ol>
+<li>Keep this page, <code>offline-console-4200.mjs</code>, and <code>.sites-checkout</code> together. You can move or rename the enclosing folder.</li>
+<li>On Windows, run <strong>Start Workshop 4200.cmd</strong> in this folder. It uses Node.js 22 or later and does not need a scheduled task.</li>
+<li>When the console reports the preview is ready, use the links above. Keep the console open while you work.</li>
+</ol>
+<p>On macOS or Linux, use Node.js 22 or later and run <code>node offline-console-4200.mjs --port 4200 --watch-source</code> from this folder.</p>
+<details><summary>Check a moved workspace without starting it</summary><p>Run <code>node offline-console-4200.mjs --port 4200 --check</code>. The editor uses bundled data. If the optional ZIP checker cannot find Tactician Launcher, set <code>WOTV_WORKBENCH_LAUNCHER</code> to its absolute folder.</p></details>
+<small>Source: <code>.sites-checkout</code>. <a href="./Handoff/Frieren/2026-12-20%20Workbench%20Ability%20Parity.md">Frieren handoff</a> · <a href="./_Rollback/Retired%20Collection%20Workshop%20Copies/ORIGINAL-LOCATIONS.txt">Retired copies</a></small>
+</main></html>

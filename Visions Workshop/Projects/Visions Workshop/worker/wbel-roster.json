@@ -1,0 +1,1782 @@
+{
+  "UN_ADSN_P_ADSN": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_DQTC_P_PSAR": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_DQTC_P_SLIM": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_DQTC_P_ZOMA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_F13L_P_LTNG": {
+    "cost": 230,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_F13L_P_NOEL": {
+    "cost": 240,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_F13L_P_SNOW": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF10_P_ARON": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF10_P_TIDU": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF10_P_YUNA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF13_P_FANG": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF13_P_HOPE": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF13_P_LTNG": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF13_P_SNOW": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF14_P_ESTN": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF14_P_GRHT": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF14_P_TNCR": {
+    "cost": 150,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF14_P_YSTL": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF15_P_ARNA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF15_P_NCTS": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF15_P_PRMP": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF1_P_WROL": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF4_P_CECL": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF4_P_GLBZ": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF4_P_KAIN": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF4_P_ROSA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF5_P_BATZ": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF5_P_EXDT": {
+    "cost": 180,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF5_P_FRIS": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF5_P_GLMS": {
+    "cost": 190,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF5_P_LENA": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF6_P_CLES": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF6_P_KFKA": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF6_P_LOCK": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF6_P_TERA": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF7AC_P_CLUD": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7AC_P_KDAJ": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7AC_P_SPRT": {
+    "cost": 190,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7AC_P_TIFA": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7R_P_RFUS": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7R_P_RUDE": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7R_P_ZACK": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF7_P_AERT": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF7_P_BART": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF7_P_CLUD": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF7_P_SPRT": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF7_P_TIFA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FF7_P_YUFE": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF8_P_EDEA": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF8_P_IRVN": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF8_P_RINA": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF8_P_SIFR": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF8_P_SQAL": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF9_P_DAGR": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FF9_P_KUJA": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FF9_P_VIVI": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FF9_P_ZDAN": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FFT_P_AGRA": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FFT_P_DELT": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FFT_P_GFGR": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_FFT_P_MSTD": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_FFT_P_ORND": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FFT_P_RAMZ": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FFX2_P_LBLN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FFX2_P_PAIN": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FFX2_P_RIKK": {
+    "cost": 190,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FFX2_P_YUNA": {
+    "cost": 200,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FMAM_P_ALPN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_FMAM_P_BRDL": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FMAM_P_EDWD": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_FMAM_P_ROYM": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ABOT": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ADLD": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_ADLD_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_AILN": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_AKST": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ALIA": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_ALIA_01": {
+    "cost": 130,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ALIA_02": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ALIA_03": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ALIM": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_AMNR": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_AMNR_01": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ASTR": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_ASTR_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_AYKA": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_BELL": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_BELS": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_BIGA": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_BRAL": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_BRWL": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_BYLO": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_CEAN": {
+    "cost": null,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_CHEL": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_CHRZ": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_CLEY": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_CMLO": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_CMRL": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_CRIS": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_CRLT": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_CWEL": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_DARD": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_DEAN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_DIAA": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_DRIO": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_DRIO_01": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_DRIS": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_DRND": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_DRZA": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_EDRC": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_EFNG": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_ELDE": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ELDE_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_ELSI": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ELSR": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ELSR_01": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ELSR_02": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ENBT": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ERAN": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ESTR": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ETRE": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_EXIA": {
+    "cost": 190,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_EXIA_02": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_FALM": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_FDRC": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_FDRC_01": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_FINA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_FINA_01": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_FINA_02": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_FRAZ": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_FRVA": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_GABL": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_GLAR": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GLMS": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GLMS_01": {
+    "cost": 180,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_GLZK": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GNBC": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_GRFD": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_GRGS": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GRSO": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GRSR": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_GRSR_01": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GRSR_02": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_GRSR_03": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_GRSR_04": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_GRTH": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_GRZA": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_GRZA_01": {
+    "cost": 230,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_GYNC": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_HLNA": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_HLNA_01": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_HLNA_02": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_HLNA_03": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_HLNA_05": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_HWLT": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_HWLT_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_HYOO": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_IBRA": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_IGEN": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_IRDL": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_IRDL_01": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_IREZ": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_JEDN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_JEDN_01": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_JEDN_02": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_JEDN_03": {
+    "cost": 200,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_JEDN_04": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_JETR": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_JRAL": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_JUME": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_JUME_01": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_KADI": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_KSHE": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_KTON": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_KTON_01": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_KTON_02": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_LATH": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_LATH_01": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LATH_02": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_LBRK": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_LCIO": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LCIO_01": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LCIO_02": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_LGZA": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_LILS": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_LILS_01": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_LILS_02": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_LLGA": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LMID": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_LMIG": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_LMRE": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_LNAN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LRNZ": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_LSTE": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_LSWL": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LUCA": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_LUCA_01": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LUCA_02": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_LVES": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_LVES_01": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_LYCS": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_MACR": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MACR_01": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MACR_02": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_MCRD": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MDNA": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_MGRT": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MICE": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MIIA": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MINU": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MLNA": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_MLNA_02": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_MONT": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MONT_01": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_MONT_03": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_MONT_04": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_MONT_10": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_MORE": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MORE_01": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_MORE_02": {
+    "cost": 200,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_MRAL": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MRLK": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MRND": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MRND_01": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_MURG": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MURM": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_MYVA": {
+    "cost": 160,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_NAIA": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_NASR": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_NEAA": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_NICL": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_NIVL": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_OBRN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_OBRN_01": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_OOOO": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_OOOO_01": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_ORDR": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ORDR_01": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_ORDR_03": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_PHBE": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_PRAY": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_PRNE": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_PRNE_01": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_QILF": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_QILF_01": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RAIN": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_RAIN_01": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_RAMD": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_RAMD_01": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_RAMD_02": {
+    "cost": 160,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_RARD": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_RART": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_REGN": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RESL": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RFAL": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RIRY": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_RIRY_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RNEL": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_ROBB": {
+    "cost": 120,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RRIR": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_RSNC": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_RSNC_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RSNC_02": {
+    "cost": 190,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_RTAL": {
+    "cost": 180,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_RUFF": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RUFF_01": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RVAL": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_RYEL": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_RYER": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_RYER_01": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_RYER_02": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_RYER_03": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_RZRN": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SAKR": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_SCAL": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_SCIA": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SDLE": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_SDLE_01": {
+    "cost": 180,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_SDLX": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_SDLX_01": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_SDLX_02": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_SERL": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SEVR": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SHLS": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_SHNC": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_SIMR": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SIRM": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SLEN": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_SLVA": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_SLVE": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_SOLL": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_SONL": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_SRJS": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_SRKN": {
+    "cost": 190,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_STIA": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_STRN": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_STRN_01": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_STRN_02": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_STRN_10": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_SZRT": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_THLA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_THLA_01": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_THLA_02": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_THLA_03": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_TITU": {
+    "cost": 50,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_TREL": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_UNII": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_URAL": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_VADM": {
+    "cost": 40,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_VERN": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_VKTR": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_VKTR_01": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_VLRC": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_VLUC": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_VNLA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_VNLA_01": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_VNLA_02": {
+    "cost": 180,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VOLK": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_VOLK_01": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRAS": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRED": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRFB": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRHW": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRID": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_VRRF": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRSB": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_VRWB": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_LW_P_VSTR": {
+    "cost": null,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_WHIS": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_LW_P_WHIS_01": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_LW_P_WLTA": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_YERM": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ZARD": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ZIZA": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ZKAL": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ZZAN": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_LW_P_ZZAN_01": {
+    "cost": 170,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_MN03_P_AGLA": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_MN03_P_CRWZ": {
+    "cost": 150,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_MN03_P_DURN": {
+    "cost": 140,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_MN03_P_HKEY": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_MN03_P_RIES": {
+    "cost": 250,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_NIER_P_ADAM": {
+    "cost": 80,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_NIER_P_EVE": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_NIER_P_N2TA": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_NIER_P_N2TB": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_NIER_P_N2TB_01": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_NIER_P_N9TS": {
+    "cost": 70,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_PRS5_P_JOKR": {
+    "cost": 110,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_PRS5_P_QUEN": {
+    "cost": 130,
+    "eligible": true,
+    "tier": 1
+  },
+  "UN_PRS5_P_VOLT": {
+    "cost": 90,
+    "eligible": true,
+    "tier": 2
+  },
+  "UN_TOMB_P_LARA": {
+    "cost": 60,
+    "eligible": true,
+    "tier": 3
+  },
+  "UN_VKPF_P_ARUZ": {
+    "cost": 220,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_VKPF_P_FREY": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_VKPF_P_LNTH": {
+    "cost": 210,
+    "eligible": false,
+    "tier": null
+  },
+  "UN_VKPF_P_LZRD": {
+    "cost": 100,
+    "eligible": true,
+    "tier": 1
+  }
+}

@@ -16,3 +16,4 @@ __pycache__/
 .env
 .env.*
 visions-workspace*.json
+/Tactician Launcher/

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "version": "1.1.0",
+  "name": "Visions Workshop Save Sync",
+  "description": "Mirror Workshop saves between the live site and 127.0.0.1:4200 in this Brave profile.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://visions-workshop.compassionatebush5.chatgpt.site/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": [
+        "keys.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
