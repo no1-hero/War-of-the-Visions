@@ -10,6 +10,7 @@
 !/Visions Workshop/Projects/Visions Workshop/
 
 # Workbench and local/retired packaging are separate from Workshop.
+/Visions Workshop/Projects/Visions Workshop/.sites-checkout/
 /Visions Workshop/Projects/Visions Workshop/Workbench/
 /Visions Workshop/Projects/Visions Workshop/releases/
 /Visions Workshop/Projects/Visions Workshop/WorkshopSyncBrave/
