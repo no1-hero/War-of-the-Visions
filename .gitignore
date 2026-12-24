@@ -1,6 +1,7 @@
 # Allow only the Workshop project and its project-level documentation.
 /*
 !/.gitignore
+!/README.md
 !/Visions Workshop/
 /Visions Workshop/*
 !/Visions Workshop/Projects/
