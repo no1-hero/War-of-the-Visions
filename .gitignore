@@ -1,19 +1,28 @@
-/WOTV Collection/*
-!/WOTV Collection/Projects/
-/WOTV Collection/Projects/*
-!/WOTV Collection/Projects/AGENTS.md
-!/WOTV Collection/Projects/README.md
-!/WOTV Collection/Projects/Visions Workshop/
-!/WOTV Collection/Notes and references/
-/WOTV Collection/Notes and references/*
-!/WOTV Collection/Notes and references/Reference/
-!/WOTV Collection/Notes and references/WOTV-Workspace-Prompt.md
+# Allow only the Workshop project and its project-level documentation.
+/*
+!/.gitignore
+!/Visions Workshop/
+/Visions Workshop/*
+!/Visions Workshop/Projects/
+/Visions Workshop/Projects/*
+!/Visions Workshop/Projects/AGENTS.md
+!/Visions Workshop/Projects/README.md
+!/Visions Workshop/Projects/Visions Workshop/
+
+# Workbench and local/retired packaging are separate from Workshop.
+/Visions Workshop/Projects/Visions Workshop/Workbench/
+/Visions Workshop/Projects/Visions Workshop/releases/
+/Visions Workshop/Projects/Visions Workshop/WorkshopSyncBrave/
+
+# Generated output, dependency caches, local project configuration and archives.
 dist/
 node_modules/
 .openai/
-*.zip
+.idea/
+.serena/
 __pycache__/
+*.zip
+*.7z
 .env
 .env.*
 visions-workspace*.json
-/Tactician Launcher/

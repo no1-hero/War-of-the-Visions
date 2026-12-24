@@ -63,7 +63,7 @@ if(!isMainThread){
   const controlToken=randomBytes(32).toString('hex');
   // Only the personal 4200 launcher opts in. The key is outside the checkout,
   // and browser persistence is exact-origin, not a cookie shared across ports.
-  const ownerDir=null; // Portable beta does not load owner credentials.
+  const ownerDir=port===4200&&process.env.LOCALAPPDATA?resolve(process.env.LOCALAPPDATA,'VisionsWorkshop4200'):null;
   const ownerKey=ownerDir?(await readFile(resolve(ownerDir,'session.key'),'utf8').catch(()=>'' )).trim():'';
   const secretPattern=/^[a-f0-9]{64}$/;
   const validSecret=(provided,expected)=>typeof provided==='string'&&secretPattern.test(provided)&&secretPattern.test(expected)&&
@@ -120,7 +120,7 @@ if(!isMainThread){
 
   function launch(){
     return new Promise((ok,fail)=>{
-      const thread=new Worker(new URL(import.meta.url),{workerData:{origin,entry,personalReference:false}});
+      const thread=new Worker(new URL(import.meta.url),{workerData:{origin,entry,personalReference:port===4200}});
       const lane={thread,requests:new Map(),retire:false,failed:false,signature:null,revision:null};
       lanes.add(lane);
       const deadline=setTimeout(()=>error(Error('Fresh bundle did not become ready.')),20000);
@@ -347,7 +347,7 @@ if(!isMainThread){
       // Cross-origin fetches, iframes, other ports and writes do not gain this role.
       const browserSite=req.headers['sec-fetch-site'];
       const documentNavigation=req.headers['sec-fetch-mode']==='navigate'&&req.headers['sec-fetch-dest']==='document';
-      const owner=false&&(!req.headers.origin||req.headers.origin===origin)&&
+      const owner=port===4200&&(!req.headers.origin||req.headers.origin===origin)&&
         (!browserSite||browserSite==='none'||browserSite==='same-origin'||documentNavigation);
       const r=await load(path.pathname+path.search,current,owner);
       const outgoing=Object.fromEntries(r.headers);
